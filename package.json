@@ -64,7 +64,7 @@
     "@dnd-kit/sortable": "^10.0.0",
     "@formkit/auto-animate": "^0.9.0",
     "@mui/material": "^7.3.5",
-    "@mui/x-date-pickers": "^8.19.0",
+    "@mui/x-date-pickers": "^8.23.0",
     "@torian12321/js-utils": "0.0.1",
     "i18next": "^25.7.1",
     "lodash": "^4.17.21",
