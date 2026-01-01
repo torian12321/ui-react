@@ -97,7 +97,7 @@
     "globals": "^16.5.0",
     "jsdom": "^27.2.0",
     "prettier": "^3.7.3",
-    "react": "^19.2.0",
+    "react": "^19.2.3",
     "react-dom": "^19.2.0",
     "rollup-plugin-visualizer": "^6.0.5",
     "storybook": "^10.1.3",
